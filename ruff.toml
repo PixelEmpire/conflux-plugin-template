@@ -1,0 +1,10 @@
+# Lint settings (CI runs `ruff check .`). Conflux's own style: 120 columns.
+line-length = 120
+
+[lint]
+select = ["E", "F", "W", "B"]
+ignore = ["E731"]
+
+[lint.per-file-ignores]
+"tests/conftest.py" = ["F401", "F403", "E402"]
+

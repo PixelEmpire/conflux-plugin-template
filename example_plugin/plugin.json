@@ -1,0 +1,20 @@
+{
+  "id": "example_plugin",
+  "name": "Example Plugin",
+  "version": "3.0.0",
+  "summary": "A working template that shows every part of the Conflux plugin API.",
+  "description": "The starting point for your own Conflux plugin. It adds a tab, tools (some only in Houdini or Blender), right-click actions, settings pages for users, the studio and projects, a permission, notifications and a notification channel, a publish check, a job kind with its own executor, a before-launch step and event handlers. Every feature lives in its own small module, so you can delete what you don't need.",
+  "author": "PixelEmpire",
+  "group": "Developer",
+  "icon": "icon.svg",
+  "dccs": ["standalone", "houdini", "nuke", "maya", "blender", "service"],
+  "entry": "plugin.py:register",
+  "enabled_by_default": true,
+  "min_conflux": "1.0",
+  "requires_tools": [],
+  "requires_packages": [],
+  "license": "MIT-0",
+  "tier": "free",
+  "repository": "https://github.com/PixelEmpire/conflux-plugin-template",
+  "homepage": "https://github.com/PixelEmpire/conflux-plugin-template#readme"
+}
